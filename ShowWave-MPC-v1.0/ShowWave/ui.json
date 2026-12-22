@@ -1,0 +1,89 @@
+{
+  "kit": "mpc-red",
+  "pages": [
+    {
+      "name": "CARRIER",
+      "controls": [
+        { "param": "Wave Blend", "widget": "knob" },
+        { "param": "Carrier Suppress", "widget": "knob" },
+        { "param": "Harmonics", "widget": "knob" },
+        { "param": "Stereo Spread", "widget": "knob" },
+        { "param": "Attack", "widget": "knob" },
+        { "param": "Release", "widget": "knob" },
+        { "param": "Output", "widget": "knob" },
+        { "widget": "empty" },
+        { "widget": "empty" },
+        { "widget": "empty" },
+        { "widget": "empty" },
+        { "widget": "empty" },
+        { "param": "Vib Rate", "widget": "knob" },
+        { "param": "Vib Depth", "widget": "knob" },
+        { "widget": "empty" },
+        { "param": "Reset CARRIER", "widget": "switch" }
+      ]
+    },
+    {
+      "name": "PHASE",
+      "controls": [
+        { "param": "Delay Depth", "widget": "knob" },
+        { "param": "Phase Rate", "widget": "knob" },
+        { "param": "Phase Shape", "widget": "knob" },
+        { "param": "Voice Spread", "widget": "knob" },
+        { "param": "Polarity", "widget": "switch" },
+        { "param": "Feedback", "widget": "knob" },
+        { "widget": "empty" },
+        { "widget": "empty" },
+        { "widget": "empty" },
+        { "widget": "empty" },
+        { "widget": "empty" },
+        { "widget": "empty" },
+        { "widget": "empty" },
+        { "widget": "empty" },
+        { "widget": "empty" },
+        { "param": "Reset PHASE", "widget": "switch" }
+      ]
+    },
+    {
+      "name": "BANDPASS",
+      "controls": [
+        { "param": "Center Freq", "widget": "knob" },
+        { "param": "Width (Q)", "widget": "knob" },
+        { "param": "Sweep Depth", "widget": "knob" },
+        { "param": "Sweep Rate", "widget": "knob" },
+        { "param": "Sweep Shape", "widget": "knob" },
+        { "param": "Sweep Mode", "widget": "switch" },
+        { "param": "Filter Mix", "widget": "knob" },
+        { "widget": "empty" },
+        { "widget": "empty" },
+        { "widget": "empty" },
+        { "widget": "empty" },
+        { "widget": "empty" },
+        { "widget": "empty" },
+        { "widget": "empty" },
+        { "widget": "empty" },
+        { "param": "Reset BANDPASS", "widget": "switch" }
+      ]
+    },
+    {
+      "name": "MIDI",
+      "controls": [
+        { "param": "Polyphonic", "widget": "switch" },
+        { "param": "CC1 Wheel", "widget": "knob" },
+        { "param": "CC74", "widget": "switch" },
+        { "param": "CC76", "widget": "switch" },
+        { "param": "Swell CC11", "widget": "knob" },
+        { "param": "Bend Range", "widget": "knob" },
+        { "param": "Glide", "widget": "knob" },
+        { "widget": "empty" },
+        { "widget": "empty" },
+        { "widget": "empty" },
+        { "widget": "empty" },
+        { "widget": "empty" },
+        { "widget": "empty" },
+        { "widget": "empty" },
+        { "widget": "empty" },
+        { "param": "Reset MIDI", "widget": "switch" }
+      ]
+    }
+  ]
+}

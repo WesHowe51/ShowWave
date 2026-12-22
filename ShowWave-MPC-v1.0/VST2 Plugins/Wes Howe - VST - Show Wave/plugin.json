@@ -1,0 +1,22 @@
+{
+  "name": "Show Wave",
+  "manufacturer": "Wes Howe",
+  "version": "1.0.0",
+  "sdk-version": "1.2",
+  "format": "vst2",
+  "kind": "instrument",
+  "uid": "ShWv",
+  "numInputs": 0,
+  "numOutputs": 2,
+  "category": "Synth",
+  "file32": "VST/showwave-arm32.so",
+  "file64": "VST/showwave-arm64.so",
+  "description": "Show Wave: 8-voice RF-inspired wave-interference synthesizer (carrier-suppressed harmonic oscillator, push-pull through-zero variable delay, sweeping variable-Q bandpass formant).",
+  "author": "Wes Howe",
+  "url": "",
+  "license": "MIT",
+  "macOS-arm64": "VST/macOS-arm64/Show Wave.vst",
+  "macOS-intel64": "VST/macOS-intel64/Show Wave.vst",
+  "windows-intel64": "VST/windows-intel64/show-wave.dll",
+  "windows-arm64": "VST/windows-arm64/show-wave.dll"
+}
